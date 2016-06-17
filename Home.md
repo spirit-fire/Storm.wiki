@@ -49,5 +49,8 @@ Welcome to the Storm wiki!
 			<version>0.9.0.1</version>
 			<scope>provided</scope>
 		</dependency>
+	/data1/thd/storm-0.8.1/bin/storm ui &
+	/data1/thd/storm-0.8.1/bin/storm nimbus &
+	/data1/thd/storm-0.8.1/bin/storm supervisor &
 	启动jar包 /data1/thd/storm-0.8.1/bin/storm jar ./storm-0.0.1-SNAPSHOT.jar com.weibo.datamining.storm.StormEntry ./out.txt
 	停止jar包 /data1/thd/storm-0.8.1/bin/storm kill 'Test storm!'
